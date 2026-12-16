@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zaim Caffe — ngopi enak, suasana asik.">
+  <title>Zaim Caffe | Ngopi Enak, Suasana Asik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#beranda"><span class="brand-icon">☕</span><span>Zaim <b>Caffe</b><small>NGOPI ENAK, SUASANA ASIK</small></span></a>
+  <button class="menu-toggle" aria-label="Buka navigasi" onclick="document.querySelector('.nav').classList.toggle('show')">☰</button>
+  <nav class="nav">
+    <a href="#beranda">Beranda</a><a href="#menu">Menu</a><a href="#tentang">Tentang</a><a href="#suasana">Suasana</a><a href="#kontak">Kontak</a>
+  </nav>
+  <a class="nav-cta" href="#menu">Pesan Sekarang ↗</a>
+</header>
+
+<main>
+<section class="hero" id="beranda">
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <span class="eyebrow">✦ TEMPAT CERITA DIMULAI</span>
+    <h1>Ngopi Enak,<br><em>Suasana Asik.</em></h1>
+    <p>Nikmati racikan kopi pilihan, makanan lezat, dan suasana nyaman untuk setiap cerita.</p>
+    <div class="hero-actions"><a class="button gold" href="#menu">Jelajahi Menu <span>→</span></a><a class="button outline" href="#tentang">Kenali Kami</a></div>
+    <div class="hero-note"><span>●</span> Dibuat dengan hati, disajikan dengan rasa.</div>
+  </div>
+  <div class="hero-stamp"><strong>ZAIM</strong><span>COFFEE<br>& GOOD TIMES</span></div>
+</section>
+
+<section class="intro" id="tentang">
+  <div><span class="eyebrow dark">SELAMAT DATANG DI ZAIM CAFFE</span><h2>Lebih dari sekadar<br><em>secangkir kopi.</em></h2></div>
+  <p>Zaim Caffe adalah tempat untuk berhenti sejenak dari kesibukan. Temukan kopi favorit, suasana hangat, dan ruang nyaman untuk bertemu teman atau menyelesaikan pekerjaan.</p>
+</section>
+
+<section class="menu-section" id="menu">
+  <div class="section-heading"><div><span class="eyebrow dark">PILIHAN FAVORIT</span><h2>Menu <em>Andalan</em></h2></div><p>Rasa istimewa untuk menemani harimu.</p></div>
+  <div class="filters"><button class="filter active" data-filter="Semua">Semua</button><button class="filter" data-filter="Kopi">Kopi</button><button class="filter" data-filter="Non-Kopi">Non-Kopi</button><button class="filter" data-filter="Makanan">Makanan</button></div>
+  <div class="menu-grid" id="menu-grid"></div>
+</section>
+
+<section class="banner" id="suasana">
+  <div class="banner-text"><span class="eyebrow">YOUR DAILY COFFEE ESCAPE</span><h2>Tempat nyaman<br>untuk <em>cerita terbaik.</em></h2><p>Datang sendiri, bersama teman, atau keluarga. Selalu ada tempat untukmu.</p><a class="button gold" href="#kontak">Kunjungi Kami →</a></div>
+</section>
+
+<section class="gallery">
+  <div class="section-heading"><div><span class="eyebrow dark">COFFEE, FRIENDS & MOMENTS</span><h2>Suasana <em>Caffe</em></h2></div><p>Sudut kecil untuk momen yang besar.</p></div>
+  <div class="gallery-grid">
+    <img src="assets/interior.jpg" alt="Interior kafe hangat">
+    <img src="assets/coffee-menu.jpg" alt="Kopi disajikan di meja">
+    <img src="assets/outdoor.jpg" alt="Suasana kedai kopi">
+  </div>
+</section>
+
+<section class="contact" id="kontak">
+  <div><span class="eyebrow">KAMI TUNGGU KEDATANGANMU</span><h2>Yuk, ngopi<br><em>bareng Zaim!</em></h2></div>
+  <div class="contact-info"><p>📍 Tambahkan alamat caffe kamu di sini</p><p>🕘 Setiap hari · 08.00–22.00 WIB</p><p>📱 Pemesanan melalui WhatsApp</p><a class="button gold" href="#" id="contact-wa">Hubungi WhatsApp ↗</a></div>
+</section>
+</main>
+<footer><a class="brand" href="#beranda"><span class="brand-icon">☕</span><span>Zaim <b>Caffe</b></span></a><p>© <span id="year"></span> Zaim Caffe. Dibuat dengan ☕ dan sepenuh hati.</p><a href="#beranda">Kembali ke atas ↑</a></footer>
+
+<div class="cart-float" id="cart-float">🛒 <span id="cart-count">0</span> item <b id="cart-total">Rp0</b><button onclick="checkout()">Pesan</button></div>
+<script src="script.js"></script>
+</body>
+</html>
